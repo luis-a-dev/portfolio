@@ -1,7 +1,7 @@
 /* Button Back to Top */
 .scroll__to__top {
     position: fixed;
-    z-index: 99;
+    z-index: 98;
 
     bottom: var(--space__xl);
     right: var(--space__2xl);
