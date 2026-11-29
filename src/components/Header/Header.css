@@ -155,6 +155,8 @@
 
     .navbar__link.active {
         pointer-events: all;
+        animation: to__left 0.5s ease forwards;
+        animation-delay: calc(0.2s + var(--i) * 1s / 7);
     } 
 
     .navbar__menu__btn{
