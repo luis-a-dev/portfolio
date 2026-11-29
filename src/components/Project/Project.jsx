@@ -19,7 +19,7 @@ function Project() {
     threshold: 0.1
   })
 
-  const isDesktop = useMediaQuery('(min-width: 1072px)')
+  const isDesktop = useMediaQuery('(min-width: 1025px)')
   const isTablet = useMediaQuery('(min-width: 728px)')
   const limit = isDesktop ? 6 : isTablet ? 4 : 3
 
