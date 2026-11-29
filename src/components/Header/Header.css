@@ -4,7 +4,7 @@
     top: 0;
     left: 0;
     width: var(--size__full);
-    height: 12vh;
+    height: var(--size__navbar__top);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,7 +15,7 @@
 
 .navbar.visible {
     background-color: var(--bg__navbar);
-    height: 8vh;
+    height: var(--size__navbar);
 }
 
 .navbar__menu {
@@ -114,18 +114,21 @@
     .navbar__menu {
         position: absolute;
         transform: translateX(50vw);
-        transition: transform 0.8s ease;
+        visibility: hidden;
+        transition: transform 0.8s ease, visibility 0s 0.8s;
     }
 
     .navbar__menu.active {
         transform: translateX(0);
+        visibility: visible;
+        transition: transform 0.8s ease;
     }
 
     .navbar__list {
         width: 35vw;
-        height: 88vh;
+        height: calc(100vh - var(--size__navbar__top));
         flex-direction: column;
-        margin-top: 12vh;
+        margin-top: var(--size__navbar__top);
         transition: all 0.5s ease;
     }
 
@@ -140,8 +143,8 @@
 
     .navbar__list.visible {
         background-color: var(--bg__navbar);
-        margin-top: 8vh;
-        height: 92vh;
+        margin-top: var(--size__navbar);
+        height: calc(100vh - var(--size__navbar));
     }
 
 

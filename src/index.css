@@ -43,6 +43,8 @@
   --size__md: 16rem;
   --size__container: 75rem;
   --size__full: 100%;
+  --size__navbar: 8vh;
+  --size__navbar__top: 12vh;
 
   --radius: 0.5rem;
   --rounded__sm: calc(var(--radius) - 2px);
@@ -63,6 +65,13 @@ html {
 @media (min-width: 1025px) {
   html {
     font-size: 90%;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --size__navbar: max(8vh, 3.5rem);
+    --size__navbar__top: max(12vh, 3.5rem);
   }
 }
 
@@ -110,7 +119,7 @@ a {
 
 section {
   width: var(--size__full);
-  min-height: calc(100svh - 8vh);
+  min-height: calc(100svh - var(--size__navbar));
   padding: var(--space__section) var(--space__xl);
   display: flex;
   flex-direction: column;
@@ -119,7 +128,7 @@ section {
 }
 
 section[id]{
-  scroll-margin-top: 8vh;
+  scroll-margin-top: var(--size__navbar);
 }
 
 section > h2 {
