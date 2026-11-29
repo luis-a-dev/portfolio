@@ -20,6 +20,7 @@
 
 .project__card__context {
     display: block;
+    text-wrap: balance;
     margin-top: var(--space__xs);
     color: var(--text__muted);
 }
