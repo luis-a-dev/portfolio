@@ -12,7 +12,7 @@ export const projects = [
   {
     id: 1,
     name: 'Alerta SOS',
-    context: 'Tesis · 2024–presente',
+    context: 'Prácticas y tesis · 2024–presente',
     description: 'App Android que alerta a tus contactos de confianza al agitar el teléfono y comparte tu ubicación en vivo.',
     img: alerta_sos,
     imgAlt: 'Pantallas de la app: inicio de sesión, alerta activa y notificaciones',
