@@ -21,7 +21,7 @@ function About() {
   })
   return (
     <section id='about' className='about' ref={sectionRef}>
-      <h2 className={`reveal ${isSectionVisible ? 'fade__in' : ''}`}>Acerca de mí</h2>
+      <h2 className={`reveal ${isSectionVisible ? 'fade__in' : ''}`}>Sobre mí</h2>
       <div className='container about__container' ref={contentRef}>
         <figure className={`about__img reveal ${isContentVisible ? 'fade__in' : ''}`}>
           <img src={photo} alt="Foto de Luis Adrián" loading='lazy' />
