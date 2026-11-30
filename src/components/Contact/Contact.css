@@ -96,6 +96,11 @@
     font-weight: 700;
 }
 
+.contact__detail a:hover,
+.contact__detail a:focus-visible {
+    text-decoration: underline;
+}
+
 @media(max-width: 992px) {
     .contact__me {
         grid-template-columns: 1fr;

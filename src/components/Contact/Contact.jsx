@@ -92,7 +92,7 @@ function Contact() {
                 </div>
                 <div className='contact__detail'>
                     <span className='contact__label'>Correo</span>
-                    <p>{email}</p>
+                    <p><a href={`mailto:${email}`}>{email}</a></p>
                 </div>
             </div>
             <div className="contact__card contact__item">
