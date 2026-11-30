@@ -39,9 +39,10 @@ function About() {
             Busco oportunidades como desarrollador backend, ya sea en 
             una empresa o como freelance.
           </p>
-          <p className='about__availability'>
-            Disponible para trabajo remoto o presencial
-          </p>
+          <ul className='about__facts'>
+            <li>Pasante de Ingeniería de Software · Universidad Autónoma de Zacatecas</li>
+            <li>Disponible para trabajo remoto o presencial</li>
+          </ul>
           <a className='btn ripple' href={cv} download='CV_Luis_Adrian_Hernandez_Cordero.pdf' onClick={(e) => rippleEffect(e)}><IoDocumentTextOutline /> Descargar CV</a>
         </div>
       </div>

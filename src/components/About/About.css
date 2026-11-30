@@ -29,10 +29,14 @@
     border-radius: var(--rounded__lg);
 }
 
-.about__availability {
+.about__facts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space__xs);
+    margin-bottom: var(--space__xl);
     font-size: var(--font__small);
     color: var(--text__muted);
-    margin-bottom: var(--space__md);
+    text-wrap: balance;
 }
 
 .about__me .btn {
@@ -46,6 +50,10 @@
         align-items: center;
     }
     
+    .about__facts {
+        text-align: center;
+    }
+
     .about__container {
         grid-template-columns: 1fr;
     }
