@@ -6,7 +6,7 @@ Sitio personal donde presento mis proyectos, quién soy y cómo contactarme. Des
 
 ## Qué incluye
 
-- **Proyectos:** tarjetas con portada, contexto, descripción y tecnologías de cada proyecto.
+- **Proyectos:** tarjetas con portada, contexto, descripción y tecnologías, y una página de detalle por proyecto con lo que hice, las decisiones técnicas y todas las tecnologías.
 - **Sobre mí:** presentación breve y descarga del CV.
 - **Contacto:** formulario que envía el mensaje por correo, con aviso de envío exitoso o fallido.
 - Diseño adaptable a celular, tableta y computadora, con animaciones al entrar cada sección.
@@ -50,7 +50,7 @@ src/
 public/           # Archivos que se publican tal cual (robots.txt, ícono)
 ```
 
-Para agregar o editar un proyecto basta con modificar `src/data/project.js`.
+Para agregar o editar un proyecto, con su tarjeta y su página de detalle, basta con modificar `src/data/project.js`.
 
 ## Publicación
 

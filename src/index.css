@@ -52,7 +52,6 @@
   --rounded__lg: calc(var(--radius) + 2px);
   --rounded__full: 50%;
 
-  color-scheme: dark;
   background-color: var(--bg__dark);
   color: var(--text__light);
 

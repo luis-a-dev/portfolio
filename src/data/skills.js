@@ -36,7 +36,7 @@ export const skills = [
     },
     {
         id: 4,
-        name: 'Node JS',
+        name: 'Node.js',
         icon: nodejsIcon
     },
     {
@@ -113,6 +113,11 @@ export const skills = [
         id: 19,
         name: 'Socket.IO',
         icon: socketioIcon
+    },
+    {
+        id: 20,
+        name: 'Firebase Cloud Messaging',
+        icon: firebaseIcon
     },
 
 ];
