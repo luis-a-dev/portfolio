@@ -50,6 +50,7 @@ function Project() {
                 title={project.name} 
                 context={project.context} 
                 description={project.description} 
+                slug={project.slug}
                 img={project.img}
                 imgAlt={project.imgAlt}
                 dev={project.dev}
